@@ -1,0 +1,96 @@
+urls:
+  - text: Contacto
+    url: /contact
+
+hero_chip: "Ingeniero en Robotica y Automatizacion"
+hero_log_title: "Bitacora de Bryan:"
+typewrite_text: "Trabajando en Isaac Sim, ROS2 y PyTorch..."
+hero_title: "Construyendo sistemas autonomos y soluciones industriales que funcionan en el mundo real."
+hero_btn_experience: "Explorar Experiencia"
+hero_btn_portfolio: "Ver Portafolio"
+
+author_bio: "Hola, soy Ingeniero en Electronica y Control con experiencia en robotica autonoma, automatizacion industrial y sistemas embebidos. Mi trayectoria combina integracion de software y hardware, incluyendo robotica con ROS2, integracion de sensores, desarrollo embebido en Linux, sistemas PLC/HMI y entornos OT industriales."
+
+section_experience_kicker: "Trayectoria Profesional"
+section_experience_title: "Experiencia Laboral"
+section_experience_desc: "Roles practicos en software de robotica, automatizacion industrial e ingenieria electrica."
+
+section_education_kicker: "Formacion Academica"
+section_education_title: "Educacion"
+section_education_desc: "Formacion formal en electronica, control y fundamentos de ingenieria que respaldan mi trabajo en robotica y automatizacion."
+
+section_portfolio_kicker: "Trabajos Destacados"
+section_portfolio_title: "Portafolio"
+section_portfolio_desc: "Proyectos de robotica y automatizacion enfocados en despliegue practico, confiabilidad e ingenieria centrada en el usuario."
+
+cta_title: "Construyamos algo significativo"
+cta_desc: "Abierto a colaboraciones en robotica, automatizacion y sistemas embebidos."
+cta_btn_contact: "Contactame"
+cv_btn: "Descargar CV"
+portfolio_link_label: "Ver Proyecto"
+
+contact_title: "Contactame"
+contact_label_name: "Tu Nombre :"
+contact_label_email: "Tu Correo :"
+contact_label_message: "Tu Mensaje :"
+contact_label_attachments: "Adjuntos :"
+contact_placeholder_name: "Ingresa Tu Nombre"
+contact_placeholder_email: "Ingresa Tu Correo"
+contact_placeholder_message: "Ingresa Tu Mensaje"
+contact_placeholder_file: "Adjuntar archivos"
+contact_submit: "Enviar"
+
+author_work_experiences:
+  - company_name: AICO Engineering
+    company_logo: AICO.jpeg
+    company_url: https://www.aico.com.ec/
+    designation: Ingeniero de Diseno
+    work_period: 2024 - Presente
+    description: Diseno, fabricacion y desarrollo de proyectos electricos de media y baja tension para industrias como Oil&Gas, automatizacion industrial, generacion, distribucion y transmision de energia.
+    visibility: true
+  - company_name: Divesco Engineering
+    company_logo: Divesco.png
+    company_url: https://www.divescoingenieria.com/
+    designation: Ingeniero de Proyectos
+    work_period: 2023 - 2024
+    description: Liderazgo de proyectos de instrumentacion y control, enfocados en desarrollo de logica de control, integracion y automatizacion industrial.
+    visibility: true
+  - company_name: Proctek
+    company_logo: Proctek.jpeg
+    company_url: https://proctek.com/
+    designation: Ingeniero de Automatizacion
+    work_period: 2022 - 2023
+    description: Programacion PLC y HMI para instalaciones industriales de Oil & Gas.
+    visibility: true
+  - company_name: Centen Labs
+    company_logo: Centen.jpeg
+    company_url: https://www.centenlabs.com/
+    designation: Ingeniero de Software Robotico
+    work_period: 2021 - 2022
+    description: Desarrollo e integracion de modulos de software robotico con ROS2 y Linux en tarjetas Nvidia Jetson, incluyendo creacion de nodos, gestion de launch files y comunicacion por topics, services y actions.
+    visibility: true
+
+author_education_details:
+  - college_logo: EPN.png
+    college_name: Escuela Politecnica Nacional
+    college_url: https://www.epn.edu.ec/
+    college_degree: Ingenieria en Electronica y Control
+    description: Licenciatura en Ciencias
+    visibility: true
+
+author_project_details:
+  - project_thumbnail: robot_demo.gif
+    project_title: Aerisbot One
+    project_description: Un robot diferencial funcional basado en ROS2 con presupuesto de bajo costo.
+    project_url: https://github.com/Galidos21/aerisbot_one.git
+    visibility: true
+  - project_thumbnail: valis.gif
+    project_title: Valis
+    project_description: Un robot capaz de mapear y navegar de forma autonoma en entornos domesticos mediante diversos sensores y algoritmos personalizados.
+    project_url: https://www.centenlabs.com/
+    visibility: true
+  - project_thumbnail: cable_creator.gif
+    project_title: Isaac Sim Cable Creator
+    project_description: Extension de IsaacSim que inserta una cadena de cápsulas con articulaciones 6d que simula cables.
+    project_url: https://github.com/Galidos21/IsaacSim-Cable-Creator.git
+    visibility: true

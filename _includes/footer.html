@@ -1,5 +1,37 @@
-<footer>
-    <p> Powered by<a href="https://github.com/sujaykundu777/devlopr-jekyll"> devlopr jekyll</a>. Hosted with <a href="https://pages.github.com">Github Pages</a>. Subscribe via
-        <a href="{{ " /feed.xml " | prepend: site.baseurl }}">RSS</a>
-    </p>
+<footer class="site-footer">
+    <div class="site-footer__top">
+        <div class="site-footer__social" aria-label="Social links">
+            <!-- {% if site.twitter_username %}
+            <a href="https://twitter.com/{{ site.twitter_username }}" target="_blank" rel="noopener" aria-label="Twitter">
+                <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+            {% endif %} -->
+            {% if site.linkedin_username %}
+            <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            {% endif %}
+            <!-- {% if site.facebook_username %}
+            <a href="https://facebook.com/{{ site.facebook_username }}" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            {% endif %} -->
+            <!-- {% if site.instagram_username %}
+            <a href="https://instagram.com/{{ site.instagram_username }}" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            {% endif %} -->
+            {% if site.github_username %}
+            <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            {% endif %}
+            {% if site.author_email %}
+            <a href="mailto:{{ site.author_email }}" aria-label="Email">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+            {% endif %}
+        </div>
+    </div>
+    <p class="site-footer__copy">&copy; Bryan Basantes {{ 'now' | date: '%Y' }}. All Rights Reserved.</p>
 </footer>

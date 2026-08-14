@@ -74,26 +74,9 @@
 
   <link rel="stylesheet" href="{{site.url}}{{site.baseurl}}/assets/css/main.css" />
   <!-- <link rel="stylesheet" href="{{site.url}}{{site.baseurl}}/assets/css/custom-style.css" /> -->
-  <link
-    rel="stylesheet"
-    href="{{site.url}}{{site.baseurl}}/assets/bower_components/lightgallery/dist/css/lightgallery.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdn.snipcart.com/themes/v3.0.0-beta.3/default/snipcart.css"
-  />
-  <link
-    rel="stylesheet"
-    href="{{site.url}}{{site.baseurl}}/assets/bower_components/bootstrap/dist/css/bootstrap.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="{{site.url}}{{site.baseurl}}/assets/bower_components/font-awesome/web-fonts-with-css/css/fontawesome-all.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="{{site.url}}{{site.baseurl}}/assets/bower_components/icono/dist/icono.min.css"
-  />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2/css/lightgallery-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <!-- Fonts-->
   <link
     href="https://fonts.googleapis.com/css?family=Quicksand&display=swap"
@@ -108,6 +91,72 @@
   />
   <script>
       var base_url = '{{ site.url}}{{site.baseurl}}' ;
+      window.siteLanguageData = {
+        en: {
+          nav: {{ site.urls | jsonify }},
+          hero_chip: "Robotics + Automation Engineer",
+          hero_log_title: "Bryan's Log:",
+          typewrite_text: {{ site.typewrite-text | jsonify }},
+          hero_title: "Building autonomous systems and industrial solutions that work in the real world.",
+          hero_bio: {{ site.author_bio | jsonify }},
+          hero_btn_experience: "Explore Experience",
+          hero_btn_portfolio: "View Portfolio",
+          section_experience_kicker: "Professional Journey",
+          section_experience_title: "Work Experience",
+          section_experience_desc: "Hands-on roles across robotics software, industrial automation, and electrical engineering.",
+          section_education_kicker: "Academic Background",
+          section_education_title: "Education",
+          section_education_desc: "Formal training in electronics, control, and engineering foundations that support my work in robotics and automation.",
+          section_portfolio_kicker: "Selected Work",
+          section_portfolio_title: "Portfolio",
+          section_portfolio_desc: "Robotics and automation projects focused on practical deployment, reliability, and user-centered engineering.",
+          cta_title: "Let\u2019s build something meaningful",
+          cta_desc: "Open to robotics, automation, and embedded systems collaborations.",
+          cta_btn_contact: "Contact Me",
+          cv_btn: "Download CV",
+          portfolio_link_label: "View Project",
+          experiences: {{ site.author_work_experiences | jsonify }},
+          education: {{ site.author_education_details | jsonify }},
+          projects: {{ site.author_project_details | jsonify }}
+        },
+        es: {
+          nav: {{ site.data.site_es.urls | jsonify }},
+          hero_chip: {{ site.data.site_es.hero_chip | jsonify }},
+          hero_log_title: {{ site.data.site_es.hero_log_title | jsonify }},
+          typewrite_text: {{ site.data.site_es.typewrite_text | jsonify }},
+          hero_title: {{ site.data.site_es.hero_title | jsonify }},
+          hero_bio: {{ site.data.site_es.author_bio | jsonify }},
+          hero_btn_experience: {{ site.data.site_es.hero_btn_experience | jsonify }},
+          hero_btn_portfolio: {{ site.data.site_es.hero_btn_portfolio | jsonify }},
+          section_experience_kicker: {{ site.data.site_es.section_experience_kicker | jsonify }},
+          section_experience_title: {{ site.data.site_es.section_experience_title | jsonify }},
+          section_experience_desc: {{ site.data.site_es.section_experience_desc | jsonify }},
+          section_education_kicker: {{ site.data.site_es.section_education_kicker | jsonify }},
+          section_education_title: {{ site.data.site_es.section_education_title | jsonify }},
+          section_education_desc: {{ site.data.site_es.section_education_desc | jsonify }},
+          section_portfolio_kicker: {{ site.data.site_es.section_portfolio_kicker | jsonify }},
+          section_portfolio_title: {{ site.data.site_es.section_portfolio_title | jsonify }},
+          section_portfolio_desc: {{ site.data.site_es.section_portfolio_desc | jsonify }},
+          cta_title: {{ site.data.site_es.cta_title | jsonify }},
+          cta_desc: {{ site.data.site_es.cta_desc | jsonify }},
+          cta_btn_contact: {{ site.data.site_es.cta_btn_contact | jsonify }},
+          cv_btn: {{ site.data.site_es.cv_btn | jsonify }},
+          portfolio_link_label: {{ site.data.site_es.portfolio_link_label | jsonify }},
+          contact_title: {{ site.data.site_es.contact_title | jsonify }},
+          contact_label_name: {{ site.data.site_es.contact_label_name | jsonify }},
+          contact_label_email: {{ site.data.site_es.contact_label_email | jsonify }},
+          contact_label_message: {{ site.data.site_es.contact_label_message | jsonify }},
+          contact_label_attachments: {{ site.data.site_es.contact_label_attachments | jsonify }},
+          contact_placeholder_name: {{ site.data.site_es.contact_placeholder_name | jsonify }},
+          contact_placeholder_email: {{ site.data.site_es.contact_placeholder_email | jsonify }},
+          contact_placeholder_message: {{ site.data.site_es.contact_placeholder_message | jsonify }},
+          contact_placeholder_file: {{ site.data.site_es.contact_placeholder_file | jsonify }},
+          contact_submit: {{ site.data.site_es.contact_submit | jsonify }},
+          experiences: {{ site.data.site_es.author_work_experiences | jsonify }},
+          education: {{ site.data.site_es.author_education_details | jsonify }},
+          projects: {{ site.data.site_es.author_project_details | jsonify }}
+        }
+      };
    </script>
 
   <!-- Jquery -->
@@ -116,19 +165,19 @@
     integrity="sha384-vk5WoKIaW/vJyUAd9n/wmopsmNhiy+L2Z+SBxGYnUkunIxVxAv/UtMOhba/xskxh"
     crossorigin="anonymous"
   ></script>
-  <!-- <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/jquery/dist/jquery.min.js"></script> -->
   <script src="{{site.url}}{{site.baseurl}}/assets/js/mode-switcher.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/jquery.easing/jquery.easing.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/jquery-mousewheel/jquery.mousewheel.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/ghosthunter/dist/jquery.ghostHunter.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/lightgallery/dist/js/lightgallery-all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2/lightgallery.umd.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/picturefill/3.0.2/picturefill.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/nanobar/nanobar.min.js"></script>
-  <script src="{{site.url}}{{site.baseurl}}/assets/bower_components/typewrite/dist/typewrite.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/imagesloaded/4.1.4/imagesloaded.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typewrite-js@0.2.0/dist/typewrite.min.js"></script>
   <script src="{{site.url}}{{site.baseurl}}/assets/js/search.js"></script>
+  <script src="{{site.url}}{{site.baseurl}}/assets/js/language-switcher.js"></script>
   <script src="{{site.url}}{{site.baseurl}}/assets/js/on-scroll-progress.js"></script>
+  <script src="{{site.url}}{{site.baseurl}}/assets/js/scroll-reveal.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.20.1/moment.min.js"></script>
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
@@ -148,41 +197,6 @@
     src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
     integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
     crossorigin="anonymous"
-  ></script>
-
-
- <!-- (you can remove the below scripts but do buy me a coffee to show some support :) -->
-<!-- Maker widget  -->
-  <script>
-    (function(d, h, m) {
-      var js,
-        fjs = d.getElementsByTagName(h)[0];
-      if (d.getElementById(m)) {
-        return;
-      }
-      js = d.createElement(h);
-      js.id = m;
-      js.onload = function() {
-        window.makerWidgetComInit({
-          position: "left",
-          widget: "ofeeof264otl2l5g-zspk40eq2gaomj2n-higi2qphmveubksi"
-        });
-      };
-      js.src = "https://makerwidget.com/js/embed.js";
-      fjs.parentNode.insertBefore(js, fjs);
-    })(document, "script", "dhm");
-  </script>
-  <!-- buy me a coffeee -->
-  <script
-    data-name="BMC-Widget"
-    src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js"
-    data-id="sujaykundu"
-    data-description="Support me on Buy me a coffee!"
-    data-message=""
-    data-color="#FF813F"
-    data-position="right"
-    data-x_margin="10"
-    data-y_margin="10"
   ></script>
 
   <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->

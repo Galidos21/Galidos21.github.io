@@ -1,40 +1,75 @@
-<style>
-/* change cover_img in config.yml */
-.jumbotron {
-    background-color: var(--main-background-color) !important;
-    background-image: url('/assets/img/{{site.hero_cover_img}}');
-    text-align: center;
-    background-attachment: fixed;
-    background-size: cover;
-    background-position: center;
-}
-.jumbotron-btns {
-  display: block;
-  margin-top: 50px;
-}
-
-.jumbotron-heading, .lead {
-  color: #fff;
-}
-</style>
-
 <!-- home hero section -->
-<div class="jumbotron">
-  <img class="author-profile-img" src="{{site.url}}{{site.baseurl}}/assets/img/{{site.author_logo}}" />
-  <p class="jumbotron-heading">Hi, I am {{site.author}} !</p>
+<section class="hero-portfolio reveal-on-scroll">
+  <div class="hero-portfolio__inner">
+    <div class="hero-portfolio__panel reveal-on-scroll reveal-delay-1">
+      <p class="hero-chip hero-chip--panel" id="hero-chip-text">Robotics + Automation Engineer</p>
+      <div class="hero-profile">
+        <div class="author-profile-frame">
+          <img
+            class="author-profile-img"
+            src="{{site.url}}{{site.baseurl}}/assets/img/{{site.author_logo}}"
+            alt="{{ site.author }} profile photo"
+          />
+        </div>
+        <h2>{{ site.author }}</h2>
+        <p>{{ site.author_location }}</p>
+        <div class="hero-social">
+          {% if site.github_username %}
+          <a
+            href="https://github.com/{{ site.github_username }}"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          {% endif %}
+          {% if site.linkedin_username %}
+          <a
+            href="https://linkedin.com/in/{{ site.linkedin_username }}"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          {% endif %}
+          {% if site.author_email %}
+          <a
+            href="mailto:{{ site.author_email }}"
+            aria-label="Email"
+            title="Email"
+          >
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+          {% endif %}
+        </div>
+      </div>
 
-  <p class="lead" id="typewriteText"></p>
-  <span>
-    {%- include github_star_button.html -%}
-    {%- include github_fork_button.html -%}
-  </span>
-  <!-- uncomment/modify buttons as you want-->
-  <div class="jumbotron-btns">
-    <a href="{{site.url}}{{site.baseurl}}/get-started">
-      <button class="btn btn-md btn-warning"> <strong>Get Started</strong> </button>
-    </a>
-    <a id="olvy-target">
-      <button class="btn btn-md btn-default"> <strong>What's New</strong> </button>
-     </a>
+      <div class="hero-code">
+        <p class="hero-code__title" id="hero-log-title">Bryan's Log:</p>
+        <p class="hero-code__line" id="typewriteText"></p>
+      </div>
+    </div>
+
+    <div class="hero-portfolio__intro reveal-on-scroll reveal-delay-2">
+      <h1 class="hero-title" id="hero-main-title">
+        Building autonomous systems and industrial solutions that work in the
+        real world.
+      </h1>
+      <p class="hero-description" id="hero-bio-text">
+        {{ site.author_bio }}
+      </p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-warning hero-btn-primary" id="hero-btn-experience"
+          ><strong>Explore Experience</strong></a
+        >
+        <a href="#portfolio" class="btn btn-light hero-btn-secondary" id="hero-btn-portfolio"
+          ><strong>View Portfolio</strong></a
+        >
+      </div>
+    </div>
   </div>
-</div>
+</section>

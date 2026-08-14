@@ -9,8 +9,131 @@ layout: full-width
     });
   });
 </script>
-    <!-- hero section-->
-    {%- include hero.html -%}
-    <div class="col-lg-8 offset-md-2">
-      {%- include recent_articles.html -%}
-    </div>
+
+<!-- hero section-->
+{%- include hero.html -%}
+
+<section class="home-professional-section reveal-on-scroll" id="experience">
+  <div class="section-heading-wrap reveal-on-scroll reveal-delay-1">
+    <p class="section-kicker" id="experience-kicker">Professional Journey</p>
+    <h2 id="experience-title">Work Experience</h2>
+    <p id="experience-description">
+      Hands-on roles across robotics software, industrial automation, and
+      electrical engineering.
+    </p>
+  </div>
+
+  <div class="experience-timeline" id="experience-timeline">
+    {% assign visible_experience = site.author_work_experiences | where: "visibility", true %}
+    {% for exp in visible_experience %}
+    <article class="experience-item reveal-on-scroll {% cycle 'exp-delays': 'reveal-delay-1', 'reveal-delay-2', 'reveal-delay-3' %}">
+      <div class="experience-dot">{{ forloop.index }}</div>
+      <div class="experience-content">
+        <div class="experience-meta">
+          <img
+            src="{{site.url}}{{site.baseurl}}/assets/img/{{ exp.company_logo }}"
+            class="experience-logo"
+            alt="{{ exp.company_name }} logo"
+          />
+          <div>
+            <h3 class="experience-title">{{ exp.designation }}</h3>
+            <p class="experience-company">
+              <a href="{{ exp.company_url }}" target="_blank" rel="noopener">{{ exp.company_name }}</a>
+              <!-- <span class="experience-period">{{ exp.work_period }}</span> -->
+            </p>
+          </div>
+        </div>
+        <p class="experience-summary">{{ exp.description }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-professional-section reveal-on-scroll" id="education">
+  <div class="section-heading-wrap reveal-on-scroll reveal-delay-1">
+    <p class="section-kicker" id="education-kicker">Academic Background</p>
+    <h2 id="education-title">Education</h2>
+    <p id="education-description">
+      Formal training in electronics, control, and engineering foundations that support my work in robotics and automation.
+    </p>
+  </div>
+
+  <div class="experience-timeline" id="education-timeline">
+    {% assign visible_education = site.author_education_details | where: "visibility", true %}
+    {% for edu in visible_education %}
+    <article class="experience-item reveal-on-scroll {% cycle 'edu-delays': 'reveal-delay-1', 'reveal-delay-2', 'reveal-delay-3' %}">
+      <div class="experience-dot">{{ forloop.index }}</div>
+      <div class="experience-content">
+        <div class="experience-meta">
+          <img
+            src="{{site.url}}{{site.baseurl}}/assets/img/{{ edu.college_logo }}"
+            class="experience-logo"
+            alt="{{ edu.college_name }} logo"
+          />
+          <div>
+            <h3 class="experience-title">{{ edu.college_degree }}</h3>
+            <p class="experience-company">
+              <a href="{{ edu.college_url }}" target="_blank" rel="noopener">{{ edu.college_name }}</a>
+            </p>
+          </div>
+        </div>
+        <p class="experience-summary">{{ edu.description }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="cv-download-wrap reveal-on-scroll reveal-delay-1">
+  <a
+    href="{{site.url}}{{site.baseurl}}/assets/CV_BryanBasantes.pdf"
+    class="btn btn-outline-secondary cv-btn"
+    download
+    id="cv-download-btn"
+  >
+    <i class="fas fa-file-download"></i>
+    <strong id="cv-btn-text">Download CV</strong>
+  </a>
+</div>
+
+<section class="home-professional-section reveal-on-scroll" id="portfolio">
+  <div class="section-heading-wrap reveal-on-scroll reveal-delay-1">
+    <p class="section-kicker" id="portfolio-kicker">Selected Work</p>
+    <h2 id="portfolio-title">Portfolio</h2>
+    <p id="portfolio-description">
+      Robotics and automation projects focused on practical deployment,
+      reliability, and user-centered engineering.
+    </p>
+  </div>
+
+  <div class="portfolio-grid" id="portfolio-grid">
+    {% assign visible_projects = site.author_project_details | where: "visibility", true %}
+    {% for project in visible_projects %}
+    <article class="portfolio-card reveal-on-scroll {% cycle 'proj-delays': 'reveal-delay-1', 'reveal-delay-2', 'reveal-delay-3' %}">
+      <img
+        src="{{site.url}}{{site.baseurl}}/assets/img/{{ project.project_thumbnail }}"
+        class="portfolio-image"
+        alt="{{ project.project_title }} thumbnail"
+      />
+      <div class="portfolio-content">
+        <h3>{{ project.project_title }}</h3>
+        <p>{{ project.project_description }}</p>
+        <a href="{{ project.project_url }}" class="portfolio-link" target="_blank" rel="noopener"
+          >View Project</a
+        >
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-contact-cta reveal-on-scroll reveal-delay-2">
+  <h2 id="cta-title">Let’s build something meaningful</h2>
+  <p id="cta-description">
+    Open to robotics, automation, and embedded systems collaborations.
+  </p>
+  <div class="home-contact-cta__actions">
+    <a href="{{site.url}}{{site.baseurl}}/contact" class="btn btn-warning" id="cta-contact-btn"><strong>Contact Me</strong></a>
+  </div>
+</section>

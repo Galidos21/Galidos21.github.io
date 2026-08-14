@@ -1,81 +1,100 @@
-title: devlopr
-subtitle: A Portfolio Jekyll Theme Built for Developers
+title: BRYAN BASANTES
+subtitle: My Portfolio
 description: >- # this means to ignore newlines until "baseurl:"
   devlopr-jekyll is a beautiful Jekyll Theme Built For Developers, which is optimized for speed and readability.
 
-url: "" # the base hostname & protocol for your site, e.g. https://example.github.io
-baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://Galidos21.github.io" # the base hostname & protocol for your site, e.g. https://example.github.io
+baseurl: "" # GitHub Pages user/organization site: no subpath
 
 # Navigation
 urls:
-    - text: Home
-      url: /
-    - text: About
-      url: /about
-    - text: Blog
-      url: /blog
-    - text: Gallery
-      url: /gallery
-    - text: Shop
-      url : /shop
+    # - text: Home
+    #   url: /
+    # - text: About
+    #   url: /about
+    # - text: Blog
+    #   url: /blog
     - text: Contact
       url : /contact
 
 
 # Edit Author details (For multi authors check _data/authors.yml)
 
-author_logo: profile.png
-author: John Doe
-author_bio: Hi, my name is John Doe. I built this site using devlopr-jekyll :D
-author_email: "mail@sujaykundu.com"
-author_location: India
-author_website_url: "https://sujaykundu.com"
-typewrite-text: devlopr is a jekyll framework built for developers. You can edit this in _config.yml file
+author_logo: authors/profile.jpg
+author: BRYAN BASANTES
+author_bio: Hi, I’m an Electronics and Control Engineer with experience in autonomous robotics, industrial automation, and embedded systems. 
+  My background combines software and hardware integration, including ROS2-based robotics, sensor integration, 
+  Linux embedded development, PLC/HMI systems, and industrial OT environments.
+author_email: "bryan.basantes21@outlook.com"
+author_location: Ecuador
+author_website_url: "https://Galidos21.github.io"
+typewrite-text: Working on Isaac Sim, ROS2 and PyTorch...
 hero_cover_img: sample_cover.jpg # replace this for changing homepage cover (eg. try cover.jpeg). Image should be in /assets/img
 
 # Experiences
 author_work_experiences:
-            - company_name: Google
-              company_logo: google.png
-              company_url: https://google.com
-              designation: Software Engineer
-              description: Worked on various Google Products
+            - company_name: AICO Engineering
+              company_logo: AICO.jpeg
+              company_url: https://www.aico.com.ec/
+              designation: Design Engineer
+              work_period: 2024 - Present
+              description: Design, manufacturing and development of medium and low voltage electrical projects across industries such as Oil&Gas, industrial automation, power generation, distribution, and transmission.
               visibility: true
-            - company_name: Microsoft
-              company_logo: microsoft.png
-              company_url: https://microsoft.com
-              designation: Azure Developer
-              description: Worked on various Azure Cloud Products
+            - company_name: Divesco Engineering
+              company_logo: Divesco.png
+              company_url: https://www.divescoingenieria.com/
+              designation: Project Engineer
+              work_period: 2023 - 2024
+              description: Led I&C projects focusing on control logic development, integration, and industrial automation.
+              visibility: true
+            - company_name: Proctek
+              company_logo: Proctek.jpeg
+              company_url: https://proctek.com/
+              designation: Automation Engineer
+              work_period: 2022 - 2023
+              description: PLC and HMI programming for Oil & Gas industrial facilities and commissioning OT system upgrades.
+              visibility: true
+            - company_name: Centen Labs
+              company_logo: Centen.jpeg
+              company_url: https://www.centenlabs.com/
+              designation: Robotics Software Engineer
+              work_period: 2021 - 2022
+              description: Developed and integrated robotic software modules using ROS2 and Linux on Nvidia Jetson developer boards, including node creation, launch file management, and inter-node communication via topics, services, and actions.
               visibility: true
 
 # Education
 author_education_details:
-              - college_logo: mit.png
-                college_name: MIT
-                college_url: https://mit.org
-                college_degree: CS Engineer
-                description: Bachelor of Technology
+              - college_logo: EPN.png
+                college_name: Escuela Politécnica Nacional
+                college_url: https://www.epn.edu.ec/
+                college_degree: Electronics and Control Engineer
+                description: Bachelor of Science
                 visibility: true
 
 # Projects
 author_project_details:
-              - project_thumbnail: gamershub.png
-                project_title: Gamers Hub
-                project_description: A Platform built for Gamers and Game Devs
-                project_url: https://gamershub.in
+              - project_thumbnail: robot_demo.gif
+                project_title: Aerisbot One
+                project_description: A functional differential robot based in ROS2 with a lowcost budget.
+                project_url: https://github.com/Galidos21/aerisbot_one.git
                 visibility: true
-              - project_thumbnail: hack4r.PNG
-                project_title: Hack4r
-                project_description: A Platform built for Hackers and Penetration Testers
-                project_url: https://hack4r.com
+              - project_thumbnail: valis.gif
+                project_title: Valis
+                project_description: A robot capable of autonomously mapping and navigating in domestic home settings using a variety of sensors and custom algorithms.
+                project_url: https://www.centenlabs.com/
+                visibility: true
+              - project_thumbnail: cable_creator.gif
+                project_title: Isaac Sim Cable Creator
+                project_description: IsaacSim extension that insert a chain of capsules with 6d joints simulating cables.
+                project_url: https://github.com/Galidos21/IsaacSim-Cable-Creator.git
                 visibility: true
 
 # social links
-twitter_username: xplor4r
-github_username:  sujaykundu777
-instagram_username: xplor4r
+twitter_username: B_Basantes21
+github_username:  Galidos21
+instagram_username: bryan_basantes21
 # facebook_username: johndoe
-# linkedin_username: johndoe
+linkedin_username: bryan-basantes
 # behance_username: johndoe
 # medium_username: johndoe
 # telegram_username: johndoe
@@ -88,18 +107,18 @@ instagram_username: xplor4r
 # hyvor_talk_website_id: 476
 
 # wakatime username (coding activity)
-wakatime_username: sujaykundu777
+# wakatime_username: sujaykundu777
 
 # mailchimp embedded form url (newsletter):
-mailchimp_form_url: https://sujaykundu.us10.list-manage.com/subscribe/post?u=50bab1c85eae24ecfb0f68361&amp;id=3a2dd721d0
+# mailchimp_form_url: https://sujaykundu.us10.list-manage.com/subscribe/post?u=50bab1c85eae24ecfb0f68361&amp;id=3a2dd721d0
 
 # contact form - (choose formspress or getform)
 # getform_endpoint: 83b703c3-9e47-4df4-ac55-e24d7eb02abc
-formspree_email: johndoe@gmail.com
+formspree_email: bryan.basantes21@outlook.com
 
 # releases - widget can be (sidebar, modal or embed)
-olvy_organization: devlopr
-olvy_widget_type: sidebar
+# olvy_organization: devlopr
+# olvy_widget_type: sidebar
 
 # syntax highlighter
 markdown: kramdown
@@ -134,7 +153,7 @@ paginate_path: "/blog/page/:num/"
 
 collections:
   products:
-    output: true
+    output: false
   authors:
     output: true
 

@@ -3,16 +3,16 @@
 <!--Add the formspree email in config.yml -->
 <form action="https://formspree.io/{{ site.formspree_email }}" method="POST" >
     <div class="form-group">
-      <label for="contact_form_name">Your Name :</label>
-      <input type="text" class="form-control" name="name" id="contact_form_name" placeholder="Enter Your Name">
+      <label for="contact_form_name" data-i18n="contact_label_name">Your Name :</label>
+      <input type="text" class="form-control" name="name" id="contact_form_name" placeholder="Enter Your Name" data-i18n-placeholder="contact_placeholder_name">
      </div>
      <div class="form-group">
-       <label for="contact_form_email">Your Email :</label>
-      <input type="email" class="form-control" name="_replyto" id="contact_form_email" placeholder="Enter Your Email">
+       <label for="contact_form_email" data-i18n="contact_label_email">Your Email :</label>
+      <input type="email" class="form-control" name="_replyto" id="contact_form_email" placeholder="Enter Your Email" data-i18n-placeholder="contact_placeholder_email">
      </div>
      <div class="form-group">
-       <label for="contact_form_message"> Your Message :</label>
-      <textarea name="_message" class="form-control" id="contact_form_message" placeholder="Enter Your Message"></textarea>
+       <label for="contact_form_message" data-i18n="contact_label_message"> Your Message :</label>
+      <textarea name="_message" class="form-control" id="contact_form_message" placeholder="Enter Your Message" data-i18n-placeholder="contact_placeholder_message"></textarea>
      </div>
-      <button type="submit" value="Send" class="btn btn-lg btn-dark">Submit</button>
+      <button type="submit" value="Send" class="btn btn-lg btn-dark" data-i18n="contact_submit">Submit</button>
  </form>

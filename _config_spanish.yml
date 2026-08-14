@@ -1,0 +1,99 @@
+title: BRYAN BASANTES
+subtitle: Mi Portafolio
+description: >-
+  devlopr-jekyll es un tema de Jekyll enfocado en velocidad y legibilidad para desarrolladores.
+
+url: "https://Galidos21.github.io"
+baseurl: "/portafolio"
+
+urls:
+    - text: Contacto
+      url : /contact
+
+author_logo: authors/profile.jpg
+author: BRYAN BASANTES
+author_bio: Hola, soy Ingeniero en Electronica y Control con experiencia en robotica autonoma, automatizacion industrial y sistemas embebidos. Mi trayectoria combina integracion de software y hardware, incluyendo robotica con ROS2, integracion de sensores, desarrollo embebido en Linux, sistemas PLC/HMI y entornos OT industriales.
+author_email: "bryan.basantes21@outlook.com"
+author_location: Ecuador
+author_website_url: "https://Galidos21.github.io"
+typewrite-text: Trabajando en Isaac Sim, ROS2 y PyTorch...
+hero_cover_img: sample_cover.jpg
+
+author_work_experiences:
+            - company_name: AICO Engineering
+              company_logo: AICO.jpeg
+              company_url: https://www.aico.com.ec/
+              designation: Ingeniero de Diseno
+              work_period: 2024 - Presente
+              description: Diseno, fabricacion y desarrollo de proyectos electricos de media y baja tension para industrias como Oil&Gas, automatizacion industrial, generacion, distribucion y transmision de energia.
+              visibility: true
+            - company_name: Divesco Engineering
+              company_logo: Divesco.png
+              company_url: https://www.divescoingenieria.com/
+              designation: Ingeniero de Proyectos
+              work_period: 2023 - 2024
+              description: Liderazgo de proyectos de instrumentacion y control, enfocados en desarrollo de logica de control, integracion y automatizacion industrial.
+              visibility: true
+            - company_name: Proctek
+              company_logo: Proctek.jpeg
+              company_url: https://proctek.com/
+              designation: Ingeniero de Automatizacion
+              work_period: 2022 - 2023
+              description: Programación de PLC e HMI para instalaciones industriales de petróleo y gas y puesta en marcha de actualizaciones de sistemas OT.
+              visibility: true
+            - company_name: Centen Labs
+              company_logo: Centen.jpeg
+              company_url: https://www.centenlabs.com/
+              designation: Ingeniero de Software Robotico
+              work_period: 2021 - 2022
+              description: Desarrollo e integracion de modulos de software robotico con ROS2 y Linux en tarjetas Nvidia Jetson, incluyendo creacion de nodos, gestion de launch files y comunicacion por topics, services y actions.
+              visibility: true
+
+author_education_details:
+              - college_logo: EPN.png
+                college_name: Escuela Politecnica Nacional
+                college_url: https://www.epn.edu.ec/
+                college_degree: Ingenieria en Electronica y Control
+                description: Licenciatura en Ciencias
+                visibility: true
+
+author_project_details:
+              - project_thumbnail: robot_demo.gif
+                project_title: Aerisbot One
+                project_description: Un robot diferencial funcional basado en ROS2 con presupuesto de bajo costo.
+                project_url: https://github.com/Galidos21/aerisbot_one.git
+                visibility: true
+              - project_thumbnail: robot_demo.gif
+                project_title: Vilu
+                project_description: Un robot capaz de mapear y navegar de forma autonoma en entornos domesticos mediante diversos sensores y algoritmos personalizados.
+                project_url: https://www.centenlabs.com/
+                visibility: true
+
+twitter_username: B_Basantes21
+github_username: Galidos21
+instagram_username: bryan_basantes21
+linkedin_username: Bryan basantes
+
+formspree_email: bryan.basantes21@outlook.com
+
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+show_author_work_experiences: true
+show_author_education_details: true
+show_author_project_details: true
+
+paginate: 4
+per_page: 4
+paginate_path: "/blog/page/:num/"
+
+collections:
+  products:
+    output: false
+  authors:
+    output: true
+
+sass:
+  sass_dir: _sass
+  style: compressed
